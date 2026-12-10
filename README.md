@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Course Student Directory
 
-## Getting Started
+A simple and responsive Course Student Directory built using Next.js, React, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+This project displays student information using a reusable, strongly typed `StudentCard` component.
+
+## Features
+
+- Displays four student records.
+- Reusable StudentCard component.
+- TypeScript interfaces and union types for props.
+- Responsive two-column student card layout.
+- Shared header using the Next.js root layout.
+- Styled using Tailwind CSS.
+
+## Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Node.js and npm
+
+## Project Structure
+
+```text
+student-portal/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   └── StudentCard.tsx
+├── public/
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Installation
+
+1. Clone or download the project.
+2. Open the project folder in your terminal.
+3. Install the dependencies:
+
+```bash
+npm install
+```
+
+## Run the Application
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## TypeScript Verification
 
-## Learn More
+Run the following command to check for TypeScript errors:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npx tsc --noEmit
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## StudentCard Component – Props Explanation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The `StudentCard` component accepts three props:
 
-## Deploy on Vercel
+| Prop | Type | Description |
+|---|---|---|
+| `name` | `string` | Student's name |
+| `course` | `string` | Student's course |
+| `status` | `'Enrolled' \| 'Pending'` | Student's enrollment status |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The component uses TypeScript to define the expected prop types. This helps prevent incorrect values and allows the same component to display different student information.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Learning Outcome
+
+Through this project, I learned how to:
+
+- Create reusable React components.
+- Pass data using props.
+- Define component props using TypeScript.
+- Use union types.
+- Build responsive layouts with Tailwind CSS.
+- Use the Next.js App Router and shared root layout.
+
