@@ -66,6 +66,13 @@ Run the following command to check for TypeScript errors:
 ```bash
 npx tsc --noEmit
 ```
+## Screenshots
+
+### Desktop View
+![Desktop View](screenshots/desktop-view.png)
+
+### Mobile View
+![Mobile View](screenshots/mobile-view.png)
 
 ## StudentCard Component – Props Explanation
 
